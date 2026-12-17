@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-19Y814YBWW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-19Y814YBWW');
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Adivina: juego de adivinar la palabra</title>
+<meta name="description" content="Juega gratis a Adivina, un juego de palabras con más de mil palabras en español, inglés, portugués y francés. 3 niveles, pistas, sonidos y música.">
+<meta name="theme-color" content="#12304a">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5847535517865165"
+     crossorigin="anonymous"></script>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJMb2dvIGRlIEFkaXZpbmEiIHhtbG5zOmMycGE9Imh0dHA6Ly9jMnBhLm9yZy9tYW5pZmVzdCI+CjxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iMTEyIiBmaWxsPSIjMTIzMDRhIi8+CjxjaXJjbGUgY3g9IjI1NiIgY3k9IjMzNSIgcj0iMTA1IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZjZmODEiIHN0cm9rZS13aWR0aD0iMjgiLz4KPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjU2IDM1Mikgc2NhbGUoLjgpIHRyYW5zbGF0ZSgtMjU2IC0zMjIpIj48cGF0aCBkPSJNMjIyIDMxOCBRMjIyIDI4MiAyNTYgMjgyIFEyOTAgMjgyIDI5MCAzMTIgUTI5MCAzMzYgMjU2IDM0OCBMMjU2IDM2MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDlmMWVlIiBzdHJva2Utd2lkdGg9IjIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPGNpcmNsZSBjeD0iMjU2IiBjeT0iMzk2IiByPSIxMyIgZmlsbD0iI2Q5ZjFlZSIvPjwvZz4KPGcgZmlsbD0iIzEyMzA0YSIgc3Ryb2tlPSIjZmZiNDAwIiBzdHJva2Utd2lkdGg9IjI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgo8cGF0aCBkPSJNOTIgMjI2IFExNzYgMjk4IDI1NiAyOTggUTMzNiAyOTggNDIwIDIyNiBRMzM2IDI2NiAyNTYgMjY2IFExNzYgMjY2IDkyIDIyNloiLz4KPHBhdGggZD0iTTE4NiAyNTggTDE5OCAxNjAgUTIyOCAxMjQgMjU2IDE2MCBRMjg0IDEyNCAzMTQgMTYwIEwzMjYgMjU4IFEyNTYgMjgwIDE4NiAyNThaIi8+CjwvZz4KPC9zdmc+Cg==">
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Adivina: juego de adivinar la palabra">
+<meta property="og:description" content="Adivina la palabra antes de que se acaben los intentos. En español, inglés, portugués y francés.">
+<meta property="og:locale" content="es_ES">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Adivina","applicationCategory":"GameApplication","operatingSystem":"Any","inLanguage":["es","en","pt","fr"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#d9f1ee;--surface:#ffffff;--ink:#12304a;--muted:#4a6a7d;
+  --accent:#ffb400;--accent-ink:#12304a;--good:#1e7b4f;--bad:#c23b4b;
+  --line:#a9d5d0;--key:#ffffff;--key-off:#c4dcd9;
+  color-scheme:light;box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0b2230;--surface:#12354a;--ink:#e6f4f2;--muted:#9bbcc6;
+    --accent:#ffc533;--accent-ink:#0b2230;--good:#5fd39b;--bad:#ff7d8c;
+    --line:#245068;--key:#17445d;--key-off:#0f2c3d;color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0b2230;--surface:#12354a;--ink:#e6f4f2;--muted:#9bbcc6;
+  --accent:#ffc533;--accent-ink:#0b2230;--good:#5fd39b;--bad:#ff7d8c;
+  --line:#245068;--key:#17445d;--key-off:#0f2c3d;color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Fredoka",system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}
+main{max-width:560px;margin:0 auto;padding:20px 16px 32px}
+header{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+h1{margin:0;font-size:2rem;font-weight:700;letter-spacing:.01em}
+.score{color:var(--muted);font-size:1rem}
+.hint{margin:6px 0 0;color:var(--muted);font-size:1.05rem}
+.stage{margin-top:14px;background:var(--surface);border:2px solid var(--line);border-radius:20px;padding:12px}
+svg{display:block;width:100%;max-width:240px;height:auto;margin:0 auto}
+.g{stroke:var(--ink);stroke-width:5;stroke-linecap:round;fill:none}
+.p{stroke:var(--bad);stroke-width:5;stroke-linecap:round;fill:none;display:none}
+.p.on{display:block}
+.lives{text-align:center;color:var(--muted);margin:4px 0 0}
+.word{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:22px 0 10px}
+.slot{width:2.2rem;height:2.9rem;display:flex;align-items:center;justify-content:center;font-size:1.9rem;font-weight:700;border-bottom:4px solid var(--ink)}
+.slot.miss{color:var(--bad)}
+.msg{min-height:2.2rem;text-align:center;font-size:1.35rem;font-weight:700;margin:0 0 10px}
+.msg.win{color:var(--good)}
+.msg.lose{color:var(--bad)}
+.keys{display:grid;grid-template-columns:repeat(auto-fit,minmax(42px,1fr));gap:8px}
+.keys button{font:inherit;font-size:1.2rem;font-weight:700;height:46px;border-radius:12px;border:2px solid var(--line);background:var(--key);color:var(--ink);cursor:pointer}
+.keys button:hover:not(:disabled){border-color:var(--accent)}
+.keys button.ok{background:var(--good);border-color:var(--good);color:var(--surface)}
+.keys button.no{background:var(--key-off);border-color:var(--key-off);color:var(--muted);text-decoration:line-through}
+.keys button:disabled{cursor:default}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.new{display:block;margin:20px auto 0;font:inherit;font-size:1.15rem;font-weight:700;padding:12px 28px;border-radius:999px;border:0;background:var(--accent);color:var(--accent-ink);cursor:pointer}
+@media (prefers-reduced-motion:no-preference){
+  .shake{animation:sh .3s}
+  @keyframes sh{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+}
+@media (max-width:380px){.slot{width:1.8rem;font-size:1.6rem}}
+.hidden{display:none!important}
+.score{text-align:right;font-weight:500}
+.lvl{height:10px;border-radius:99px;background:var(--line);overflow:hidden;margin-top:10px}
+.lvl i{display:block;height:100%;width:0;background:var(--accent);transition:width .4s}
+.row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px}
+.row .menu{margin:14px 0 0}
+.langs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 14px}
+.langs button{font:inherit;font-size:1rem;padding:7px 14px;border-radius:10px;border:2px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.langs button.sel{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:700}
+body{background-image:radial-gradient(circle at 15% 0%,color-mix(in srgb,var(--accent) 38%,transparent),transparent 45%),radial-gradient(circle at 95% 35%,color-mix(in srgb,var(--good) 28%,transparent),transparent 42%);background-attachment:fixed}
+main{position:relative;z-index:1}
+.bg{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.bg span{position:absolute;bottom:-80px;font-weight:700;color:var(--ink);opacity:.1}
+.stage{box-shadow:0 6px 0 color-mix(in srgb,var(--accent) 75%,transparent)}
+.boom{border-color:var(--bad)}
+.conf{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}
+.conf i{position:absolute;top:-16px;width:10px;height:16px;border-radius:2px}
+@media (prefers-reduced-motion:no-preference){
+.bg span{animation:fl linear infinite}
+@keyframes fl{to{transform:translateY(-125vh) rotate(30deg)}}
+.start h1 span{display:inline-block;animation:tt .7s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes tt{from{opacity:0;transform:translateY(-40px) scale(.5) rotate(-12deg)}}
+.start .new{animation:pl 1.6s ease-in-out infinite}
+@keyframes pl{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 60%,transparent)}50%{transform:scale(1.07);box-shadow:0 0 0 14px transparent}}
+.p{stroke-dasharray:1}
+.p.on{animation:dr .45s ease-out both}
+@keyframes dr{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.slot.pop,.keys button.ok,.msg.win,.msg.lose{animation:po .45s cubic-bezier(.3,1.6,.5,1)}
+@keyframes po{0%{transform:scale(.3);opacity:0}100%{transform:scale(1);opacity:1}}
+.keys button.no{animation:sh .3s}
+.bump{animation:bp .5s}
+@keyframes bp{50%{transform:scale(1.5);color:var(--accent)}}
+.boom{animation:bm .6s}
+@keyframes bm{20%{transform:translateX(-10px) rotate(-1.5deg)}40%{transform:translateX(10px) rotate(1.5deg)}60%{transform:translateX(-6px)}80%{transform:translateX(6px)}}
+.conf i{animation:cf 2s ease-in forwards}
+@keyframes cf{to{transform:translate(var(--dx),110vh) rotate(720deg)}}
+}
+.start{text-align:center;padding-top:28px}
+.start h1{font-size:3.4rem}
+.start p{color:var(--muted);font-size:1.1rem;margin:8px 0 22px}
+.start .best{margin:18px 0 0}
+.cats{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:26px}
+.cats button{font:inherit;font-size:1rem;font-weight:500;padding:8px 14px;border-radius:999px;border:2px solid var(--line);background:var(--key);color:var(--ink);cursor:pointer}
+.cats button.sel{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.menu{display:block;margin:12px auto 0;font:inherit;font-size:1rem;background:none;border:0;color:var(--muted);text-decoration:none;cursor:pointer}
+.menu:hover{color:var(--ink)}
+.logo{display:block;width:112px;height:112px;margin:0 auto 6px}
+html{-webkit-text-size-adjust:100%}
+svg{max-height:38vh}
+.keys button{touch-action:manipulation}
+@media (min-width:700px){
+main{max-width:720px;padding-top:32px}
+h1{font-size:2.6rem}
+.start h1{font-size:4.6rem}
+.logo{width:140px;height:140px}
+svg{max-width:300px}
+.slot{width:2.8rem;height:3.5rem;font-size:2.3rem}
+.keys{grid-template-columns:repeat(auto-fit,minmax(54px,1fr))}
+.keys button{height:56px;font-size:1.4rem}
+.msg{font-size:1.6rem}
+.hint,.score{font-size:1.2rem}
+.cats button{font-size:1.1rem;padding:10px 18px}
+.how{max-width:620px}
+}
+@media (min-width:1100px){
+main{max-width:860px}
+svg{max-width:340px}
+.slot{width:3.2rem;height:4rem;font-size:2.6rem}
+}
+@media (max-width:400px){
+main{padding:14px 10px 24px}
+h1{font-size:1.6rem}
+.start h1{font-size:2.9rem}
+.logo{width:92px;height:92px}
+.word{gap:5px}
+.slot{width:1.65rem;height:2.4rem;font-size:1.5rem}
+.keys{gap:5px;grid-template-columns:repeat(auto-fit,minmax(34px,1fr))}
+.keys button{height:42px;font-size:1.05rem}
+}
+@media (max-height:520px) and (orientation:landscape){
+svg{max-width:150px}
+.start{padding-top:8px}
+}
+.foot{max-width:560px;margin:0 auto;padding:8px 16px 28px;text-align:center;color:var(--muted);font-size:.95rem;position:relative;z-index:1}
+.foot a{color:var(--muted);margin:0 8px;text-decoration:none}
+.foot a:hover{color:var(--ink);text-decoration:underline}
+.page{display:none;max-width:680px;margin:0 auto;padding:28px 18px 48px;line-height:1.6;position:relative;z-index:1}
+.page:target{display:block}
+.page h1{margin-top:0}
+.page h2{margin-top:26px}
+.page a{color:var(--ink)}
+body.sub main,body.sub .foot{display:none}
+[hidden]{display:none!important}
+.start .nmsg{color:var(--bad);margin:-6px 0 14px;font-size:.98rem;font-weight:700}
+.start .nmsg:empty{display:none}
+.pill{display:flex;align-items:center;justify-content:center;gap:8px;margin:14px auto 0;padding:11px 26px;border-radius:999px;font:inherit;font-weight:700;font-size:1.05rem;cursor:pointer;color:var(--ink);border:2px solid var(--accent);background:linear-gradient(180deg,color-mix(in srgb,var(--accent) 28%,var(--surface)),var(--surface));box-shadow:0 4px 0 color-mix(in srgb,var(--accent) 75%,transparent);transition:transform .15s,box-shadow .15s}
+.pill:hover{transform:translateY(-2px);box-shadow:0 6px 0 color-mix(in srgb,var(--accent) 75%,transparent)}
+.pill:active{transform:translateY(3px);box-shadow:0 1px 0 color-mix(in srgb,var(--accent) 75%,transparent)}
+.pill.alt{border-color:var(--line);background:var(--surface);box-shadow:0 4px 0 var(--line)}
+.pill.alt:hover{box-shadow:0 6px 0 var(--line)}
+.pill.alt:active{box-shadow:0 1px 0 var(--line)}
+#topbtn::before{content:'\1F3C6';font-size:1.2em}
+#topbtn{margin-top:38px}
+@media (max-width:400px){#topbtn{margin-top:30px}}
+.nm{display:block;margin:0 auto 16px;width:min(280px,100%);font:inherit;font-size:1.15rem;text-align:center;padding:10px 14px;border-radius:14px;border:2px solid var(--line);background:var(--surface);color:var(--ink)}
+.nm:focus{outline:3px solid var(--accent);border-color:var(--accent)}
+.topbox{position:fixed;inset:0;background:rgba(5,20,30,.62);display:flex;align-items:center;justify-content:center;padding:16px;z-index:50}
+.tb{background:var(--surface);color:var(--ink);border:2px solid var(--accent);border-radius:20px;width:min(460px,100%);max-height:88vh;overflow:auto;padding:18px}
+.tb h2{margin:0 0 10px;text-align:center}
+.tb ol{margin:0;padding:0;list-style:none}
+.tb li{display:flex;gap:10px;padding:6px 0;border-bottom:1px dashed var(--line)}
+.tb li b{width:2.2rem;color:var(--muted)}
+.tb li span:first-of-type{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tb p{text-align:center;color:var(--muted)}
+.tb .new{margin-top:14px}
+</style>
+</head>
+<body>
+<div class="bg" id="bg" aria-hidden="true"></div>
+<main>
+  <section class="start" id="start">
+    <svg class="logo" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="112" fill="#12304a"/>
+<circle cx="256" cy="335" r="105" fill="none" stroke="#ff6f81" stroke-width="28"/>
+<g transform="translate(256 352) scale(.8) translate(-256 -322)"><path d="M222 318 Q222 282 256 282 Q290 282 290 312 Q290 336 256 348 L256 362" fill="none" stroke="#d9f1ee" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="256" cy="396" r="13" fill="#d9f1ee"/></g>
+<g fill="#12304a" stroke="#ffb400" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+<path d="M92 226 Q176 298 256 298 Q336 298 420 226 Q336 266 256 266 Q176 266 92 226Z"/>
+<path d="M186 258 L198 160 Q228 124 256 160 Q284 124 314 160 L326 258 Q256 280 186 258Z"/>
+</g></svg>
+    <h1>Adivina</h1>
+    <p>Supera 3 niveles, cada uno más difícil, con palabras más largas. Elige un tema.</p>
+    <div class="langs" id="langs"></div>
+    <div class="cats" id="cats"></div>
+    <input class="nm" id="name" type="text" maxlength="14" autocomplete="nickname" hidden>
+    <p class="nmsg" id="nmsg"></p>
+    <button class="new" id="play" type="button">Jugar</button>
+    <button class="pill" id="topbtn" type="button" hidden>Top 100</button>
+    <p class="best" id="best"></p>
+  </section>
+  <div id="game" class="hidden">
+  <header>
+    <h1>Adivina</h1>
+    <div class="score" id="score">Racha: 0</div>
+  </header>
+  <div class="lvl"><i id="lvlbar"></i></div>
+  <p class="hint" id="hint"></p>
+  <div class="stage" id="stage">
+    <svg viewBox="0 0 200 220" role="img" aria-label="Dibujo del muñeco">
+      <path class="g" d="M20 205 H130 M50 205 V15 H140 V40"/>
+      <circle class="p" cx="140" cy="58" r="18"/>
+      <g id="hat" style="display:none;fill:var(--surface);stroke:var(--bad);stroke-width:5;stroke-linecap:round;stroke-linejoin:round">
+        <path d="M106 40 Q124 52 140 52 Q156 52 174 40"/>
+        <path d="M124 46 L126 28 Q133 22 140 28 Q147 22 154 28 L156 46"/>
+      </g>
+      <path class="p" d="M140 76 V128"/>
+      <path class="p" d="M140 90 L116 112"/>
+      <path class="p" d="M140 90 L164 112"/>
+      <path class="p" d="M140 128 L120 165"/>
+      <path class="p" d="M140 128 L160 165"/>
+    </svg>
+    <p class="lives" id="lives"></p>
+  </div>
+  <div class="word" id="word" aria-live="polite"></div>
+  <p class="msg" id="msg"></p>
+  <div class="keys" id="keys"></div>
+  <button class="new" id="new" type="button">Palabra nueva</button>
+  <div class="row">
+    <button class="menu" id="tip" type="button">Pista (-15 pts)</button>
+    <button class="menu" id="mute" type="button">Sonido: sí</button>
+    <button class="menu" id="mus" type="button">Música: sí</button>
+    <button class="menu" id="menu" type="button">Menú</button>
+  </div>
+  </div>
+</main>
+<div class="topbox" id="topbox" hidden><div class="tb" role="dialog" aria-modal="true"><h2 id="tbh"></h2><div class="langs"><button id="ttp" type="button" class="sel"></button><button id="tts" type="button"></button></div><ol id="tbl"></ol><p id="tbm"></p><button class="new" id="tbx" type="button"></button></div></div>
+<footer class="foot"><a href="#privacidad">Privacidad</a><a href="#acerca">Acerca de</a><a href="#contacto">Contacto</a></footer>
+<section class="page" id="privacidad"><p><a href="#">&larr; Volver al juego</a></p><h1>Política de privacidad</h1><p>Última actualización: 22 de noviembre de 2026.</p>
+<p>Adivina es un juego gratuito en español. Esta página explica qué información se usa cuando juegas.</p>
+<h2>Datos que se guardan</h2><p>El juego no te pide correo ni contraseña. Tu récord y tu mejor racha se guardan en tu propio navegador (almacenamiento local). Puedes borrarlos limpiando los datos del navegador.</p>
+<p>Si participas en el ranking mundial (Top 100), se guardan en una base de datos en internet el apodo que escribas, tu puntaje y un código aleatorio de tu dispositivo, que sirve solo para actualizar tu propio récord. No uses tu nombre completo ni datos personales como apodo. Si quieres que borremos un apodo, escríbenos.</p>
+<p>Para que otra persona no pueda usar tu apodo, guardamos junto a él un código aleatorio de tu dispositivo. Si borras los datos del navegador o cambias de dispositivo, ese código se pierde y no podrás recuperar el apodo.</p>
+<h2>Servicios de terceros</h2><p>Para mostrar la letra del juego se cargan fuentes desde Google Fonts, por lo que Google puede recibir tu dirección IP al abrir la página.</p>
+<h2>Publicidad y cookies</h2><p>Este sitio puede mostrar anuncios de Google AdSense. Google y sus socios publicitarios pueden usar cookies para mostrar anuncios según tus visitas a este y otros sitios. Puedes administrar o desactivar los anuncios personalizados en <a href="https://adssettings.google.com">adssettings.google.com</a> y conocer más en <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.</p>
+<h2>Niños</h2><p>El juego no pide datos reales. Recomendamos que los menores usen siempre un apodo y no su nombre completo.</p>
+<h2>Contacto</h2><p>Si tienes preguntas sobre esta política, escribe a adivinagames@gmail.com.</p></section>
+<section class="page" id="acerca"><p><a href="#">&larr; Volver al juego</a></p><h1>Acerca de</h1><p>Adivina es un juego de palabras en español hecho para divertirse y practicar vocabulario. Tiene más de mil palabras en temas como frutas, animales, países, historia, ciencia y música, 3 niveles de dificultad, pistas y sonidos.</p>
+<p>Se juega gratis desde el celular o la computadora, sin descargar nada ni crear una cuenta.</p><h2>Cómo se juega</h2>
+<p>Elige un tema y toca Jugar. Cada letra que aciertas aparece en su lugar y cada letra que fallas dibuja una parte del muñeco. Adivina la palabra antes de que se acaben los intentos.</p>
+<p>Hay 3 niveles y en todos tienes 6 intentos. En el nivel 1 las palabras son cortas, en el nivel 2 medianas y en el nivel 3 largas.</p>
+<h2>Preguntas frecuentes</h2>
+<p><strong>¿Cuántas palabras tiene?</strong> Más de mil, en temas como frutas, animales, países, historia, ciencia y música.</p>
+<p><strong>¿Cómo funcionan los puntos y las pistas?</strong> Ganas puntos por cada palabra. Una pista te destapa una letra, pero cada vez cuesta más puntos.</p>
+<p><strong>¿Es gratis?</strong> Sí, se juega gratis desde el navegador.</p>
+</section>
+<section class="page" id="contacto"><p><a href="#">&larr; Volver al juego</a></p><h1>Contacto</h1><p>¿Tienes una sugerencia, encontraste un error o quieres proponer palabras nuevas? Escríbenos a <strong>adivinagames@gmail.com</strong>.</p></section>
+<script>(function(){function r(){var h=location.hash.slice(1),on=h==='privacidad'||h==='acerca'||h==='contacto';document.body.classList.toggle('sub',on);if(on)window.scrollTo(0,0)}addEventListener('hashchange',r);r()})();</script>
+<!-- ANUNCIO: aquí puedes pegar el bloque de anuncio (ins) que te dé AdSense, por ejemplo debajo del juego. No pongas anuncios pegados a los botones del teclado. -->
+<script>
+(function(){
+  var DATA,ES={"Frutas": "mango,piña,guayaba,aguacate,chinola,plátano,sandía,naranja,limón,cereza,fresa,melón,mandarina,coco,uva,durazno,ciruela,granada,tamarindo,guanábana,manzana,pera,kiwi,mamey", "Animales": "caballo,tortuga,murciélago,delfín,cocodrilo,mariposa,jirafa,elefante,gallina,conejo,ballena,tiburón,pingüino,camello,cangrejo,hormiga,serpiente,lagartija,mosquito,gaviota,águila,ardilla,cabra,tigre,zorro,pulpo,loro,iguana,manatí", "Países": "argentina,colombia,venezuela,guatemala,portugal,dominicana,méxico,españa,francia,alemania,italia,brasil,uruguay,paraguay,ecuador,panamá,honduras,nicaragua,jamaica,canadá,japón,china,egipto,noruega,suecia,irlanda,marruecos,australia,cuba,perú,chile,bolivia", "Comida": "sancocho,tostones,empanada,chicharrón,habichuelas,mangú,arroz,pollo,ensalada,espagueti,hamburguesa,pizza,tamal,pastelón,quipe,yuca,batata,bizcocho,helado,galleta,chocolate,sándwich,tortilla,mondongo,mofongo", "Cosas": "teléfono,guitarra,bicicleta,paraguas,computadora,ventilador,televisor,refrigerador,almohada,cuchillo,tenedor,espejo,ventana,puerta,zapato,sombrero,mochila,lápiz,cuaderno,reloj,linterna,martillo,tijeras,cepillo,botella,abanico,colchón,escalera,candado,calculadora", "Deportes": "béisbol,natación,baloncesto,voleibol,fútbol,tenis,boxeo,ciclismo,atletismo,gimnasia,karate,softbol,ajedrez,patinaje,surf,golf,esgrima,remo,judo,rugby,bádminton", "Profesiones": "doctor,maestra,bombero,ingeniero,abogado,carpintero,policía,enfermera,mecánico,piloto,cocinero,panadero,dentista,arquitecto,electricista,plomero,periodista,veterinario,peluquera,pintor,cantante,músico,agricultor,albañil,zapatero", "Naturaleza": "montaña,volcán,huracán,relámpago,cascada,arrecife,desierto,bosque,pradera,tormenta,arcoíris,cometa,planeta,galaxia,playa,laguna,manantial,isla,tornado,glaciar,selva,palmera,orquídea,girasol,cactus,estrella,eclipse", "Historia": "colón,descubrimiento,taínos,caciques,anacaona,enriquillo,caonabo,guarionex,hatuey,colonia,conquista,carabela,almirante,fortaleza,ozama,cimarrones,piratas,corsarios,trinitaria,duarte,sánchez,mella,restauración,anexión,república,constitución,soberanía,libertad,patria,himno,bandera,escudo,batalla,ejército,general,héroe,prócer,invasión,ocupación,revolución,tratado,imperio,faraón,pirámide,romano,gladiador,coliseo,griego,espartano,vikingo,castillo,caballero,armadura,medieval,feudal,monarquía,reina,rey,príncipe,corona,trono,museo,momia,jeroglífico,antiguo,civilización,azteca,maya,inca,conquistador,cruzada,guerra", "Ciencia": "átomo,molécula,energía,gravedad,magnetismo,electrón,protón,neutrón,célula,bacteria,virus,genética,evolución,fósil,dinosaurio,laboratorio,experimento,hipótesis,teoría,fórmula,ecuación,química,física,biología,geología,astronomía,oxígeno,hidrógeno,carbono,nitrógeno,helio,mercurio,hierro,cobre,oro,plata,aluminio,platino,diamante,cristal,mineral,roca,sismo,terremoto,tsunami,atmósfera,clima,temperatura,presión,velocidad,aceleración,fricción,inercia,órbita,satélite,asteroide,meteorito,supernova,nebulosa,cohete,astronauta,luna,sol,marte,júpiter,saturno,neptuno,urano,venus,tierra,universo,ecosistema,fotosíntesis,vacuna,medicina", "Tecnología": "internet,teclado,ratón,pantalla,impresora,programa,aplicación,contraseña,archivo,carpeta,correo,mensaje,navegador,servidor,algoritmo,robot,drone,bluetooth,batería,cargador,auricular,micrófono,cámara,video,sensor,pixel,código,datos,nube,red,enlace,página,sitio,buscador,descarga,memoria,procesador,disco,emoji,videojuego,consola,control,realidad,virtual,inteligencia,artificial,tableta,portátil,escritorio,altavoz,antena,pantallazo,usuario,perfil,cuenta,clave,redes,chat", "Hogar": "cocina,sala,comedor,dormitorio,baño,balcón,terraza,patio,garaje,techo,pared,suelo,cortina,alfombra,sofá,mesa,silla,cama,sábana,manta,armario,gaveta,estante,lámpara,bombillo,enchufe,interruptor,nevera,estufa,horno,microondas,licuadora,tostadora,plancha,lavadora,secadora,aspiradora,escoba,trapeador,cubeta,jabón,toalla,ducha,inodoro,lavamanos,cuadro,florero,vela,cerradura,llave,timbre,buzón,jardín,cerca,portón,sartén,olla", "Ropa": "camisa,camiseta,pantalón,falda,vestido,chaqueta,abrigo,sudadera,short,medias,calcetines,zapatillas,sandalias,chancletas,botas,gorra,bufanda,guantes,cinturón,corbata,traje,pijama,bata,uniforme,bolso,cartera,gafas,anillo,collar,pulsera,aretes,sombrilla,impermeable,chaleco,mallas,tenis,delantal,pañuelo,jeans,blusa,suéter,camisón", "Música": "merengue,bachata,salsa,reguetón,bolero,jazz,rock,pop,tambora,güira,acordeón,saxofón,trompeta,trombón,violín,violonchelo,contrabajo,flauta,clarinete,piano,tambor,bongó,maracas,conga,timbal,arpa,ukelele,banjo,armónica,melodía,ritmo,armonía,canción,coro,orquesta,concierto,compositor,director,partitura,nota,escala,acorde,serenata,balada,vals,tango,cumbia,samba,cantautor,micrófono,escenario,bailarín,disco,letra,estribillo,solista,dúo", "Cuerpo": "cabeza,cabello,frente,ceja,ojo,pestaña,nariz,labio,diente,lengua,mejilla,oreja,cuello,hombro,brazo,codo,muñeca,mano,dedo,uña,pecho,espalda,cintura,cadera,pierna,rodilla,tobillo,pie,talón,corazón,pulmón,hígado,riñón,estómago,intestino,cerebro,hueso,músculo,piel,sangre,vena,arteria,columna,costilla,cráneo,garganta,barbilla,ombligo,pulgar,palma,nudillo,esqueleto,articulación,respiración,pulso,sudor,bostezo,estornudo", "Escuela": "escuela,colegio,aula,pizarra,tiza,borrador,pupitre,libro,bolígrafo,regla,compás,transportador,sacapuntas,goma,pegamento,crayón,marcador,papel,examen,tarea,lección,clase,recreo,maestro,estudiante,alumno,diploma,matemática,lengua,geografía,ciencias,inglés,dibujo,asignatura,calificación,horario,vacaciones,graduación,diccionario,enciclopedia,lectura,escritura,ortografía,gramática,suma,resta,multiplicación,división,fracción,problema,respuesta,pregunta,compañero,uniforme,secundaria", "Transporte": "carro,guagua,motor,motocicleta,camión,autobús,taxi,metro,tren,avión,barco,lancha,velero,yate,ferry,canoa,patineta,scooter,ambulancia,patrulla,grúa,tractor,volqueta,avioneta,globo,aeropuerto,puerto,terminal,estación,semáforo,autopista,carretera,puente,túnel,peaje,gasolina,neumático,volante,frenos,retrovisor,parabrisas,timón,ancla,pasajero,conductor,chofer,motoconcho,teleférico,monorriel,cohete,vagón,andén", "Mar": "caracol,ostra,langosta,camarón,calamar,anguila,atún,sardina,salmón,bacalao,mero,pargo,chillo,dorado,manta,raya,foca,morsa,nutria,orca,coral,alga,ola,marea,oleaje,faro,muelle,bahía,golfo,cabo,península,estrecho,caribe,atlántico,pacífico,arena,sal,espuma,corriente,náufrago,buzo,snorkel,anzuelo,red", "Retos": "administración,desarrollo,paralelepípedo,electricidad,refrigeración,independencia,biblioteca,democracia,hipopótamo,rinoceronte,otorrinolaringólogo,pentágono,sinfonía,aventura,laberinto,telescopio,microscopio,helicóptero,submarino,constelación,fotografía,arqueología,camaleón,fenómeno", "Ciudades": "madrid,barcelona,parís,londres,roma,berlín,lisboa,moscú,tokio,pekín,sídney,cairo,nairobi,lima,bogotá,caracas,quito,habana,miami,chicago,toronto,atenas,viena,praga,dublín,oslo,estocolmo,ámsterdam,bruselas,ginebra,venecia,florencia,sevilla,valencia,toledo,cancún,acapulco,medellín,cartagena,valparaíso,montevideo", "Herramientas": "martillo,destornillador,alicate,serrucho,taladro,tornillo,clavo,tuerca,cinta,pala,machete,hacha,rastrillo,carretilla,soldadora,nivel,brocha,rodillo,pintura,cemento,ladrillo,bloque,arena,grava,varilla,andamio,casco,lija,cincel,llana,cepillo,escuadra,manguera,tenazas,sierra,palanca", "Fantasía": "dragón,unicornio,sirena,hada,duende,gigante,bruja,mago,hechicero,fantasma,vampiro,zombi,trol,ogro,centauro,minotauro,fénix,grifo,hidra,cíclope,medusa,genio,varita,hechizo,poción,conjuro,espada,escudo,profecía,leyenda,mito,fábula,cuento,princesa,misterio,héroe,villano,monstruo,sombra,magia,encanto", "Cocina": "café,té,jugo,batida,refresco,limonada,agua,leche,malta,flan,pastel,torta,brownie,donut,churro,mantecado,paleta,caramelo,gelatina,turrón,majarete,dulce,miel,azúcar,sal,pimienta,orégano,cilantro,ajo,cebolla,tomate,pepino,zanahoria,remolacha,repollo,lechuga,brócoli,espinaca,berenjena,calabaza,maíz,frijol,lenteja,garbanzo,avena,trigo,harina,aceite,vinagre,mantequilla,queso", "Plantas": "roble,pino,caoba,ceiba,higuera,almendro,mangle,bambú,helecho,musgo,rosa,margarita,tulipán,clavel,jazmín,lirio,violeta,hibisco,buganvilia,azucena,lavanda,menta,albahaca,romero,tomillo,hierbabuena,sábila,nopal,yagrumo,semilla,raíz,tallo,hoja,flor,fruto,rama,corteza,espina,pétalo", "Valores": "alegría,tristeza,miedo,enojo,sorpresa,amor,cariño,orgullo,vergüenza,esperanza,paciencia,valentía,honestidad,respeto,bondad,generosidad,humildad,gratitud,amistad,lealtad,confianza,tolerancia,justicia,solidaridad,perdón,ternura,nostalgia,curiosidad,envidia,celos,emoción,calma,soledad,felicidad,ánimo,sueño,pesadilla,recuerdo,imaginación,talento,disciplina,esfuerzo,constancia,sabiduría,libertad,igualdad"};
+var DATAS={es:ES,en:{"Fruits": "apple,banana,orange,mango,grape,lemon,cherry,peach,pineapple,strawberry,watermelon,blueberry,raspberry,coconut,papaya,apricot,pomegranate,tangerine,pear,plum,fig,lime,melon,kiwi", "Animals": "dog,cat,horse,rabbit,turtle,dolphin,elephant,giraffe,penguin,crocodile,butterfly,kangaroo,squirrel,octopus,hedgehog,hippopotamus,rhinoceros,chimpanzee,lion,tiger,bear,wolf,fox,monkey,zebra,camel,eagle,parrot,shark", "Countries": "spain,mexico,france,germany,italy,brazil,canada,japan,china,egypt,argentina,colombia,portugal,australia,venezuela,switzerland,guatemala,jamaica,peru,chile,cuba,bolivia,ecuador,panama,honduras,nicaragua,uruguay,paraguay,norway,sweden,ireland,morocco", "Food": "bread,pizza,burger,cheese,chocolate,sandwich,spaghetti,pancake,omelette,sausage,breakfast,vegetable,lasagna,popcorn,pretzel,dumpling,milkshake,cucumber,rice,chicken,salad,soup,cookie,cake,tortilla", "Things": "phone,table,chair,window,pencil,umbrella,backpack,bicycle,computer,keyboard,telescope,flashlight,suitcase,notebook,microscope,refrigerator,screwdriver,toothbrush,spoon,fork,plate,bottle,clock,mirror,candle,lantern,scissors,hammer,ladder,basket", "Sports": "soccer,tennis,boxing,cycling,baseball,swimming,basketball,volleyball,gymnastics,skateboard,badminton,athletics,wrestling,archery,surfing,marathon,snowboard,handball,golf,rugby,karate", "Jobs": "doctor,teacher,pilot,farmer,dentist,firefighter,carpenter,engineer,architect,plumber,journalist,electrician,veterinarian,astronaut,photographer,musician,mechanic,scientist,baker,painter,singer,lawyer,nurse,chef,barber", "Nature": "river,mountain,volcano,thunder,rainbow,desert,forest,waterfall,hurricane,earthquake,sunshine,island,glacier,meadow,lightning,tornado,galaxy,planet,sea,lake,valley,cave,cliff,storm,cloud,snow,wind", "History": "pyramid,pharaoh,gladiator,castle,knight,armor,medieval,empire,emperor,queen,king,prince,crown,throne,museum,mummy,ancient,civilization,explorer,expedition,treasure,compass,galleon,navigator,viking,soldier,revolution,independence,battle,army,hero,republic,constitution,freedom,anthem,monument,temple,senate,legion,fortress,pirate,colony,conquest,discovery,caravel,admiral,treaty,kingdom,dynasty,archaeology,artifact,relic,chariot,catapult,scroll,tomb,legend,ruins,aztec,maya,inca,roman,greek,spartan,monarchy,feudal,crusade,parliament,renaissance,pioneer,warrior,flag", "Science": "atom,molecule,energy,gravity,magnet,electron,proton,cell,bacteria,virus,genetics,evolution,fossil,dinosaur,laboratory,experiment,hypothesis,theory,formula,chemistry,physics,biology,oxygen,hydrogen,carbon,helium,diamond,crystal,nucleus,neutron,asteroid,meteor,comet,orbit,satellite,rocket,universe,moon,sun,mars,jupiter,saturn,neptune,uranus,venus,earth,mercury,iron,copper,gold,silver,aluminum,platinum,mineral,rock,tsunami,atmosphere,climate,temperature,pressure,velocity,friction,inertia,magnetism,electricity,laser,radar,vaccine,medicine,ecosystem,photosynthesis,vitamin,protein,enzyme,chromosome", "Technology": "internet,keyboard,mouse,screen,printer,program,application,password,folder,email,message,browser,server,algorithm,robot,drone,bluetooth,battery,charger,headphones,microphone,camera,sensor,pixel,software,hardware,network,website,chat,video,podcast,stream,hacker,wifi,router,cable,antenna,speaker,tablet,laptop,desktop,console,videogame,virtual,reality,intelligence,artificial,data,cloud,link,page,search,download,upload,memory,processor,disk,code", "Home": "kitchen,bedroom,bathroom,balcony,garage,ceiling,wall,floor,curtain,carpet,sofa,pillow,blanket,wardrobe,drawer,lamp,fridge,oven,microwave,blender,toaster,washer,vacuum,broom,bucket,soap,towel,mirror,living,dining,roof,door,window,stairs,garden,fence,gate,pan,pot,cup,glass,jar,ladle,strainer,grater,opener,mattress,hammock,blinds,fireplace,pantry,laundry,shelf,socket,switch,bulb,key", "Clothes": "shirt,pants,skirt,dress,jacket,coat,sweater,shorts,socks,sneakers,sandals,boots,hat,scarf,gloves,belt,tie,suit,pajamas,uniform,purse,wallet,glasses,ring,necklace,bracelet,earrings,raincoat,blouse,jeans,heels,slippers,vest,sweatshirt,leggings,apron,handkerchief,cap,sunglasses,watch,backpack,hoodie", "Music": "guitar,piano,violin,trumpet,saxophone,flute,drum,harp,melody,rhythm,harmony,song,chorus,orchestra,concert,composer,conductor,note,chord,lyrics,singer,band,stage,dancer,album,serenade,ballad,waltz,bass,cello,clarinet,trombone,accordion,ukulele,banjo,harmonica,bongo,maracas,conga,tambourine,xylophone,organ,jazz,rock,pop,reggae,bolero,cumbia,samba,opera,symphony,solo,duet,trio,tune,beat,verse", "Body": "head,hair,forehead,eyebrow,eye,nose,mouth,lip,tooth,tongue,cheek,ear,neck,shoulder,arm,elbow,wrist,hand,finger,nail,chest,back,waist,hip,leg,knee,ankle,foot,stomach,intestine,palm,knuckle,thumb,skeleton,joint,muscle,bone,skin,blood,vein,artery,spine,rib,skull,throat,chin,navel,heart,lung,liver,kidney,brain,sweat,pulse,breath,yawn,sneeze,eyelash", "School": "school,classroom,blackboard,chalk,eraser,desk,book,pen,ruler,sharpener,glue,crayon,marker,paper,exam,homework,lesson,recess,student,diploma,mathematics,geography,science,english,dictionary,graduation,folder,binder,stapler,timetable,vacation,scholarship,university,college,degree,lecture,reading,writing,spelling,grammar,addition,subtraction,multiplication,division,fraction,problem,answer,question,classmate,principal,librarian,textbook,syllabus,subject,grade", "Transport": "car,bus,truck,taxi,subway,train,airplane,helicopter,boat,ship,sailboat,yacht,ferry,canoe,scooter,ambulance,tractor,airport,harbor,station,highway,bridge,tunnel,gasoline,tire,steering,passenger,driver,motorcycle,bicycle,minibus,trolley,tram,monorail,wagon,platform,ticket,luggage,suitcase,boarding,runway,captain,anchor,rudder,engine,brakes,windshield,seatbelt,traffic,signal,crossing,roundabout", "Sea": "shell,clam,oyster,lobster,shrimp,squid,eel,tuna,sardine,salmon,seal,walrus,otter,whale,coral,seaweed,wave,tide,lighthouse,pier,bay,gulf,peninsula,ocean,atlantic,pacific,beach,surfer,crab,starfish,seahorse,urchin,jellyfish,reef,current,shipwreck,diver,snorkel,hook,net,oar,lifeguard,sand,salt", "Challenges": "administration,development,parallelepiped,electricity,refrigeration,independence,library,democracy,hippopotamus,rhinoceros,pentagon,adventure,labyrinth,helicopter,submarine,constellation,photography,chameleon,phenomenon,extraordinary,responsibility,communication,imagination,architecture", "Cities": "madrid,barcelona,paris,london,rome,berlin,lisbon,moscow,tokyo,beijing,sydney,cairo,nairobi,lima,bogota,caracas,quito,havana,miami,chicago,toronto,athens,vienna,prague,dublin,oslo,stockholm,amsterdam,brussels,geneva,venice,florence,seville,valencia,cancun,medellin,cartagena,montevideo,managua,kingston,nassau", "Tools": "pliers,saw,drill,screw,nail,nut,bolt,tape,shovel,machete,axe,rake,wheelbarrow,welder,level,brush,roller,paint,cement,brick,block,gravel,rod,scaffold,helmet,sandpaper,chisel,trowel,square,hose,wrench,lever,jack,rivet,hinge,padlock", "Fantasy": "dragon,unicorn,mermaid,fairy,goblin,giant,witch,wizard,sorcerer,ghost,vampire,zombie,troll,ogre,centaur,minotaur,phoenix,griffin,hydra,cyclops,medusa,genie,wand,spell,potion,sword,shield,prophecy,myth,fable,story,princess,mystery,villain,monster,shadow,magic,dungeon,amulet,talisman,chest", "Kitchen": "coffee,tea,juice,smoothie,soda,lemonade,water,milk,flan,pie,brownie,donut,churro,candy,jelly,sugar,salt,pepper,oregano,cilantro,garlic,onion,tomato,carrot,beet,cabbage,lettuce,broccoli,spinach,eggplant,pumpkin,corn,bean,lentil,chickpea,oats,wheat,flour,oil,vinegar,ham,bacon,egg,fish,snack,lunch,dinner,recipe,season,boil,fry", "Plants": "oak,pine,mahogany,almond,mangrove,bamboo,fern,moss,rose,daisy,tulip,carnation,jasmine,lily,violet,hibiscus,lavender,mint,basil,rosemary,thyme,aloe,cactus,seed,root,stem,leaf,flower,branch,bark,thorn,petal,nursery,harvest,fertilizer,grass,lawn,shrub,vine", "Values": "joy,sadness,fear,anger,surprise,love,affection,pride,shame,hope,patience,courage,honesty,respect,kindness,generosity,humility,gratitude,friendship,loyalty,trust,tolerance,justice,solidarity,forgiveness,tenderness,nostalgia,curiosity,envy,jealousy,emotion,calm,loneliness,happiness,spirit,dream,nightmare,memory,talent,discipline,effort,perseverance,wisdom,equality,empathy,courtesy"},pt:{"Frutas": "maçã,banana,laranja,manga,uva,limão,cereja,pêssego,abacaxi,morango,melancia,mamão,goiaba,coco,maracujá,framboesa,tangerina,abacate,pera,ameixa,figo,lima,melão,kiwi", "Animais": "cachorro,gato,cavalo,coelho,tartaruga,golfinho,elefante,girafa,pinguim,crocodilo,borboleta,canguru,esquilo,polvo,jacaré,hipopótamo,rinoceronte,papagaio,leão,tigre,urso,lobo,raposa,macaco,zebra,camelo,águia,tubarão,cobra", "Países": "brasil,portugal,espanha,frança,alemanha,itália,argentina,colômbia,méxico,japão,china,egito,canadá,austrália,venezuela,paraguai,uruguai,moçambique,peru,chile,cuba,bolívia,equador,panamá,honduras,nicarágua,noruega,suécia,irlanda,marrocos,rússia,índia", "Comida": "pão,pizza,queijo,chocolate,sanduíche,macarrão,feijoada,pastel,brigadeiro,coxinha,tapioca,salada,sorvete,biscoito,hambúrguer,churrasco,omelete,sobremesa,arroz,frango,sopa,bolo,torta,iogurte,manteiga", "Coisas": "telefone,mesa,cadeira,janela,lápis,mochila,bicicleta,computador,teclado,telescópio,lanterna,mala,caderno,microscópio,geladeira,escova,espelho,relógio,colher,garfo,prato,garrafa,vela,cobertor,tesoura,martelo,escada,cesta,balão,câmera", "Esportes": "futebol,tênis,boxe,ciclismo,beisebol,natação,basquete,voleibol,ginástica,skate,badminton,atletismo,judô,remo,surfe,maratona,handebol,capoeira,golfe,rúgbi,caratê", "Profissões": "médico,professor,piloto,fazendeiro,dentista,bombeiro,carpinteiro,engenheiro,arquiteto,encanador,jornalista,eletricista,veterinário,astronauta,fotógrafo,músico,mecânico,cientista,padeiro,pintor,advogado,enfermeira,cozinheiro,barbeiro,garçom", "Natureza": "rio,montanha,vulcão,trovão,arcoíris,deserto,floresta,cachoeira,furacão,terremoto,ilha,geleira,campo,relâmpago,tornado,galáxia,planeta,cometa,lago,vale,caverna,penhasco,tempestade,nuvem,neve,vento,chuva", "História": "pirâmide,faraó,gladiador,castelo,cavaleiro,armadura,medieval,império,imperador,rainha,rei,príncipe,coroa,trono,museu,múmia,antigo,civilização,explorador,expedição,tesouro,bússola,galeão,navegador,viking,soldado,revolução,independência,batalha,exército,herói,república,constituição,liberdade,hino,monumento,templo,senado,legião,fortaleza,pirata,colônia,conquista,descobrimento,caravela,almirante,tratado,reino,dinastia,arqueologia,artefato,relíquia,carruagem,catapulta,pergaminho,túmulo,lenda,ruínas,asteca,maia,inca,romano,grego,espartano,monarquia,feudal,cruzada,parlamento,renascimento,pioneiro,guerreiro,bandeira", "Ciência": "átomo,molécula,energia,gravidade,ímã,elétron,próton,célula,bactéria,vírus,genética,evolução,fóssil,dinossauro,laboratório,experimento,hipótese,teoria,fórmula,química,física,biologia,oxigênio,hidrogênio,carbono,hélio,diamante,cristal,núcleo,nêutron,asteroide,meteoro,cometa,órbita,satélite,foguete,universo,lua,sol,marte,júpiter,saturno,netuno,urano,vênus,terra,mercúrio,ferro,cobre,ouro,prata,alumínio,platina,mineral,rocha,tsunami,atmosfera,clima,temperatura,pressão,velocidade,fricção,inércia,magnetismo,eletricidade,laser,radar,vacina,medicina,ecossistema,fotossíntese,vitamina,proteína,enzima,cromossomo", "Tecnologia": "internet,teclado,mouse,tela,impressora,programa,aplicativo,senha,pasta,mensagem,navegador,servidor,algoritmo,robô,drone,bluetooth,bateria,carregador,fone,microfone,câmera,sensor,pixel,software,hardware,rede,site,arquivo,chat,vídeo,podcast,hacker,wifi,roteador,cabo,antena,tablet,notebook,console,videogame,virtual,realidade,inteligência,artificial,dados,nuvem,link,página,busca,download,memória,processador,disco,código,conta,perfil,usuário,emoji", "Casa": "cozinha,quarto,banheiro,varanda,garagem,teto,parede,piso,cortina,tapete,sofá,travesseiro,cobertor,armário,gaveta,lâmpada,forno,microondas,liquidificador,torradeira,máquina,aspirador,vassoura,balde,sabão,toalha,escada,sala,telhado,porta,janela,jardim,cerca,portão,panela,frigideira,xícara,copo,jarra,colador,ralador,abridor,colchão,rede,persiana,lareira,despensa,lavanderia,prateleira,tomada,interruptor,fechadura,campainha,ferro,secadora,fogão,pia", "Roupas": "camisa,calça,saia,vestido,jaqueta,casaco,suéter,bermuda,meias,sandália,botas,chapéu,cachecol,luvas,cinto,gravata,terno,pijama,uniforme,bolsa,carteira,óculos,anel,colar,pulseira,brincos,capa,blusa,jeans,salto,chinelo,colete,moletom,legging,avental,lenço,boné,relógio,mochila,fantasia,maiô,shorts", "Música": "violão,piano,violino,trompete,saxofone,flauta,tambor,harpa,melodia,ritmo,harmonia,canção,coro,orquestra,concerto,compositor,maestro,nota,acorde,letra,cantor,banda,palco,dançarino,álbum,serenata,balada,valsa,baixo,violoncelo,clarinete,trombone,acordeão,ukulele,banjo,gaita,bongô,maracas,conga,pandeiro,xilofone,órgão,jazz,rock,pop,reggae,bolero,cumbia,samba,ópera,sinfonia,solo,dueto,trio,batida,verso,solista", "Corpo": "cabeça,cabelo,testa,sobrancelha,olho,nariz,boca,lábio,dente,língua,bochecha,orelha,pescoço,ombro,braço,cotovelo,pulso,mão,dedo,unha,peito,costas,cintura,quadril,perna,joelho,tornozelo,pé,estômago,intestino,palma,junta,polegar,esqueleto,articulação,músculo,osso,pele,sangue,veia,artéria,coluna,costela,crânio,garganta,queixo,umbigo,coração,pulmão,fígado,rim,cérebro,suor,respiração,bocejo,espirro,cílio,panturrilha", "Escola": "escola,lousa,giz,borracha,livro,caneta,régua,compasso,apontador,cola,marcador,papel,prova,tarefa,lição,recreio,aluno,diploma,matemática,geografia,ciências,inglês,dicionário,formatura,biblioteca,professora,quadro,pasta,grampeador,horário,férias,bolsa,universidade,faculdade,curso,palestra,leitura,escrita,ortografia,gramática,soma,subtração,multiplicação,divisão,fração,problema,resposta,pergunta,colega,diretor,bibliotecária,apostila,disciplina,nota,lápis", "Transporte": "carro,ônibus,caminhão,táxi,metrô,trem,avião,helicóptero,barco,navio,veleiro,iate,balsa,canoa,patinete,ambulância,trator,aeroporto,porto,estação,rodovia,ponte,túnel,gasolina,pneu,volante,passageiro,motorista,moto,bicicleta,bonde,teleférico,monotrilho,vagão,plataforma,bilhete,bagagem,mala,embarque,pista,capitão,âncora,leme,motor,freio,parabrisa,cinto,trânsito,sinal,faixa,rotatória,estacionamento", "Mar": "concha,marisco,ostra,lagosta,camarão,lula,enguia,atum,sardinha,salmão,foca,morsa,lontra,baleia,coral,alga,onda,maré,farol,cais,baía,golfo,península,oceano,atlântico,pacífico,praia,surfista,caranguejo,estrela,ouriço,recife,correnteza,naufrágio,mergulhador,anzol,rede,remo,areia,sal,espuma,horizonte,jangada,barco", "Desafios": "administração,desenvolvimento,paralelepípedo,eletricidade,refrigeração,independência,biblioteca,democracia,hipopótamo,rinoceronte,pentágono,aventura,labirinto,helicóptero,submarino,constelação,fotografia,camaleão,fenômeno,extraordinário,responsabilidade,comunicação,imaginação,arquitetura", "Cidades": "madri,barcelona,paris,londres,roma,berlim,lisboa,moscou,tóquio,pequim,sidney,cairo,nairóbi,lima,bogotá,caracas,quito,havana,miami,chicago,toronto,atenas,viena,praga,dublin,oslo,estocolmo,amsterdã,bruxelas,genebra,veneza,florença,sevilha,valência,cancún,medelín,cartagena,montevidéu,manágua,kingston,nassau", "Ferramentas": "alicate,serrote,furadeira,parafuso,prego,porca,fita,pá,picareta,facão,machado,ancinho,carrinho,solda,nível,pincel,rolo,tinta,cimento,tijolo,bloco,cascalho,andaime,capacete,lixa,formão,esquadro,mangueira,alavanca,macaco,rebite,dobradiça,cadeado,corrente,cabo,serra", "Fantasia": "dragão,unicórnio,sereia,fada,duende,gigante,bruxa,mago,feiticeiro,fantasma,vampiro,zumbi,troll,ogro,centauro,minotauro,fênix,grifo,hidra,ciclope,medusa,gênio,varinha,feitiço,poção,espada,escudo,profecia,mito,fábula,história,princesa,mistério,vilão,monstro,sombra,magia,calabouço,amuleto,talismã,baú", "Cozinha": "café,chá,suco,vitamina,refrigerante,limonada,água,leite,pudim,brownie,rosquinha,churros,bala,gelatina,açúcar,sal,pimenta,orégano,coentro,alho,cebola,tomate,pepino,cenoura,beterraba,repolho,alface,brócolis,espinafre,berinjela,abóbora,milho,lentilha,aveia,trigo,farinha,óleo,vinagre,queijo,presunto,bacon,ovo,peixe,lanche,almoço,jantar,receita,tempero,ferver,fritar,assar", "Plantas": "carvalho,pinheiro,mogno,amendoeira,mangue,bambu,samambaia,musgo,rosa,margarida,tulipa,cravo,jasmim,lírio,violeta,hibisco,lavanda,hortelã,manjericão,alecrim,tomilho,babosa,cacto,semente,raiz,caule,folha,flor,fruto,galho,casca,espinho,pétala,viveiro,colheita,plantio,adubo,grama,gramado", "Valores": "alegria,tristeza,medo,raiva,surpresa,amor,carinho,orgulho,vergonha,esperança,paciência,coragem,honestidade,respeito,bondade,generosidade,humildade,gratidão,amizade,lealdade,confiança,tolerância,justiça,solidariedade,perdão,ternura,saudade,curiosidade,inveja,ciúme,emoção,calma,solidão,felicidade,ânimo,sonho,pesadelo,memória,imaginação,talento,disciplina,esforço,perseverança,sabedoria,igualdade,empatia"},fr:{"Fruits": "pomme,banane,orange,mangue,raisin,citron,cerise,pêche,ananas,fraise,pastèque,framboise,abricot,noix,prune,poire,mandarine,myrtille,figue,melon,kiwi,goyave,avocat,pamplemousse", "Animaux": "chien,chat,cheval,lapin,tortue,dauphin,éléphant,girafe,pingouin,crocodile,papillon,kangourou,écureuil,pieuvre,hérisson,hippopotame,rhinocéros,perroquet,lion,tigre,ours,loup,renard,singe,zèbre,chameau,aigle,requin,serpent", "Pays": "france,espagne,italie,allemagne,belgique,suisse,canada,japon,chine,égypte,argentine,colombie,portugal,australie,mexique,brésil,maroc,sénégal,pérou,chili,cuba,bolivie,équateur,panama,honduras,nicaragua,uruguay,paraguay,norvège,suède,irlande,russie", "Nourriture": "pain,fromage,chocolat,croissant,baguette,crêpe,omelette,salade,soupe,gâteau,saucisse,sandwich,tarte,macaron,raclette,ratatouille,confiture,gaufre,riz,poulet,biscuit,yaourt,beurre,miel,nouilles", "Objets": "téléphone,table,chaise,fenêtre,crayon,parapluie,cartable,bicyclette,ordinateur,clavier,télescope,lampe,valise,cahier,microscope,réfrigérateur,tournevis,brosse,cuillère,fourchette,assiette,bouteille,horloge,bougie,lanterne,ciseaux,marteau,échelle,panier,ballon", "Sports": "football,tennis,boxe,cyclisme,baseball,natation,basketball,volleyball,gymnastique,escrime,badminton,athlétisme,judo,aviron,surf,marathon,handball,pétanque,golf,rugby,karaté", "Métiers": "médecin,professeur,pilote,fermier,dentiste,pompier,menuisier,ingénieur,architecte,plombier,journaliste,électricien,vétérinaire,astronaute,photographe,musicien,mécanicien,boulanger,peintre,chanteur,chauffeur,avocat,infirmière,cuisinier,coiffeur", "Nature": "rivière,montagne,volcan,tonnerre,orage,désert,forêt,cascade,ouragan,séisme,soleil,île,glacier,prairie,éclair,tornade,galaxie,planète,lac,vallée,grotte,falaise,tempête,nuage,neige,vent,pluie", "Histoire": "pyramide,pharaon,gladiateur,château,chevalier,armure,médiéval,empire,empereur,reine,roi,prince,couronne,trône,musée,momie,ancien,civilisation,explorateur,expédition,trésor,boussole,galion,navigateur,viking,soldat,révolution,indépendance,bataille,armée,héros,république,constitution,liberté,hymne,monument,temple,sénat,légion,forteresse,pirate,colonie,conquête,découverte,caravelle,amiral,traité,royaume,dynastie,archéologie,artefact,relique,char,catapulte,parchemin,tombe,légende,ruines,aztèque,maya,inca,romain,grec,spartiate,monarchie,féodal,croisade,parlement,renaissance,pionnier,guerrier,drapeau", "Science": "atome,molécule,énergie,gravité,aimant,électron,proton,cellule,bactérie,virus,génétique,évolution,fossile,dinosaure,laboratoire,expérience,hypothèse,théorie,formule,chimie,physique,biologie,oxygène,hydrogène,carbone,hélium,diamant,cristal,noyau,neutron,astéroïde,météore,comète,orbite,satellite,fusée,univers,lune,soleil,mars,jupiter,saturne,neptune,uranus,vénus,terre,mercure,fer,cuivre,or,argent,aluminium,platine,minéral,roche,tsunami,atmosphère,climat,température,pression,vitesse,friction,inertie,magnétisme,électricité,laser,radar,vaccin,médecine,écosystème,photosynthèse,vitamine,protéine,enzyme,chromosome", "Technologie": "internet,clavier,souris,écran,imprimante,programme,application,identifiant,dossier,message,navigateur,serveur,algorithme,robot,drone,bluetooth,batterie,chargeur,casque,microphone,caméra,capteur,pixel,logiciel,matériel,réseau,site,fichier,chat,vidéo,podcast,wifi,routeur,câble,antenne,tablette,portable,console,virtuel,réalité,intelligence,artificielle,données,nuage,lien,page,recherche,téléchargement,mémoire,processeur,disque,code,compte,profil,utilisateur,emoji,notification,sauvegarde", "Maison": "cuisine,chambre,salon,balcon,garage,plafond,mur,plancher,rideau,tapis,canapé,oreiller,couverture,armoire,tiroir,lampe,frigo,four,mixeur,machine,aspirateur,balai,seau,savon,serviette,miroir,escalier,jardin,salle,toit,porte,fenêtre,clôture,portail,casserole,poêle,tasse,verre,bocal,louche,passoire,râpe,matelas,hamac,volet,cheminée,buanderie,étagère,prise,interrupteur,ampoule,serrure,sonnette,fer,cuisinière,évier,robinet", "Vêtements": "chemise,pantalon,jupe,robe,veste,manteau,pull,short,chaussettes,baskets,sandales,bottes,chapeau,écharpe,gants,ceinture,cravate,costume,pyjama,uniforme,sac,portefeuille,lunettes,bague,collier,bracelet,boucles,imperméable,blouse,jean,talons,pantoufles,gilet,sweat,legging,tablier,mouchoir,casquette,montre,déguisement,maillot,salopette", "Musique": "guitare,piano,violon,trompette,saxophone,flûte,tambour,harpe,mélodie,rythme,harmonie,chanson,orchestre,concert,compositeur,chef,note,accord,paroles,chanteur,groupe,scène,danseur,album,sérénade,ballade,valse,basse,violoncelle,clarinette,trombone,accordéon,ukulélé,banjo,harmonica,bongo,maracas,conga,tambourin,xylophone,orgue,jazz,rock,pop,reggae,boléro,cumbia,samba,opéra,symphonie,solo,duo,trio,refrain,couplet,soliste,berceuse", "Corps": "tête,cheveux,front,sourcil,nez,bouche,lèvre,dent,langue,joue,oreille,cou,épaule,bras,coude,poignet,main,doigt,ongle,poitrine,dos,taille,hanche,jambe,genou,cheville,pied,estomac,intestin,paume,jointure,pouce,squelette,articulation,muscle,os,peau,sang,veine,artère,colonne,côte,crâne,gorge,menton,nombril,poumon,foie,rein,cerveau,sueur,pouls,souffle,bâillement,éternuement,cil,mollet,cuisse", "École": "école,classe,tableau,craie,gomme,pupitre,livre,stylo,règle,compas,colle,feutre,papier,examen,devoirs,leçon,récréation,professeur,élève,diplôme,mathématiques,géographie,sciences,anglais,dictionnaire,bibliothèque,classeur,agrafeuse,horaire,vacances,bourse,université,collège,licence,conférence,lecture,écriture,orthographe,grammaire,addition,soustraction,multiplication,division,fraction,problème,réponse,question,camarade,directeur,bibliothécaire,manuel,matière,note,cahier,crayon", "Transport": "voiture,autobus,camion,taxi,métro,train,avion,hélicoptère,bateau,navire,voilier,yacht,traversier,canoë,trottinette,ambulance,tracteur,aéroport,port,gare,autoroute,pont,tunnel,essence,pneu,volant,passager,conducteur,moto,vélo,minibus,tramway,téléphérique,monorail,wagon,quai,billet,bagage,valise,embarquement,piste,capitaine,ancre,gouvernail,moteur,freins,ceinture,circulation,feu,passage,parking,garage", "Mer": "coquillage,palourde,huître,homard,crevette,calmar,anguille,thon,sardine,saumon,phoque,morse,loutre,baleine,corail,algue,vague,marée,phare,jetée,baie,golfe,péninsule,océan,atlantique,pacifique,plage,surfeur,crabe,étoile,hippocampe,oursin,méduse,récif,courant,naufrage,plongeur,hameçon,filet,rame,sable,sel,écume,horizon", "Défis": "administration,développement,parallélépipède,électricité,réfrigération,indépendance,bibliothèque,démocratie,hippopotame,rhinocéros,pentagone,aventure,labyrinthe,hélicoptère,constellation,photographie,caméléon,phénomène,extraordinaire,responsabilité,communication,imagination,architecture,civilisation", "Villes": "madrid,barcelone,paris,londres,rome,berlin,lisbonne,moscou,tokyo,pékin,sydney,caire,nairobi,lima,bogota,caracas,quito,havane,miami,chicago,toronto,athènes,vienne,prague,dublin,oslo,stockholm,amsterdam,bruxelles,genève,venise,florence,séville,valence,cancún,medellín,carthagène,montevideo,managua,kingston,nassau", "Outils": "marteau,tournevis,pince,scie,perceuse,vis,clou,écrou,boulon,ruban,pelle,pioche,machette,hache,râteau,brouette,soudure,niveau,pinceau,rouleau,peinture,ciment,brique,parpaing,gravier,échafaudage,casque,ciseau,truelle,équerre,tuyau,levier,cric,rivet,charnière,cadenas", "Fantaisie": "dragon,licorne,sirène,fée,lutin,géant,sorcière,magicien,sorcier,fantôme,vampire,zombie,troll,ogre,centaure,minotaure,phénix,griffon,hydre,cyclope,génie,baguette,sort,potion,épée,bouclier,prophétie,mythe,fable,histoire,princesse,mystère,méchant,monstre,ombre,magie,donjon,amulette,talisman,coffre,portail", "Cuisine": "café,thé,jus,smoothie,soda,limonade,eau,lait,flan,brownie,beignet,churro,bonbon,gelée,sucre,sel,poivre,origan,coriandre,ail,oignon,tomate,concombre,carotte,betterave,chou,laitue,brocoli,épinard,aubergine,citrouille,maïs,haricot,lentille,pois,avoine,blé,farine,huile,vinaigre,jambon,bacon,poisson,goûter,déjeuner,dîner,recette,assaisonnement,bouillir,frire,cuire", "Plantes": "chêne,pin,acajou,amandier,mangrove,bambou,fougère,mousse,rose,marguerite,tulipe,jasmin,lys,violette,hibiscus,lavande,menthe,basilic,romarin,thym,aloès,cactus,graine,racine,tige,feuille,fleur,fruit,branche,écorce,épine,pétale,pépinière,récolte,semis,arrosage,engrais,herbe,pelouse", "Valeurs": "joie,tristesse,peur,colère,surprise,amour,affection,fierté,honte,espoir,patience,courage,honnêteté,respect,bonté,générosité,humilité,gratitude,amitié,loyauté,confiance,tolérance,justice,solidarité,pardon,tendresse,nostalgie,curiosité,envie,jalousie,émotion,calme,solitude,bonheur,esprit,rêve,cauchemar,souvenir,imagination,talent,discipline,effort,persévérance,sagesse,égalité,empathie"}};
+var I={
+es:{sub:'Supera 3 niveles, cada uno más difícil, con palabras más largas. Elige un tema.',play:'Jugar',all:'Todas',hint:'Pista: {0} · {1} letras',nw:'Palabra nueva',tip:'Pista (-{0} pts)',son:'Sonido: sí',sonNo:'Sonido: no',menu:'Menú',lives:'Intentos restantes: {0}',score:'Nivel {0}/3 - {1} pts - Racha {2}',win:'¡Ganaste! +{0} puntos',winEra:'. Era {0}',winLv:'. ¡Nivel {0}!',winFin:'. ¡Completaste los 3 niveles!',lose:'Perdiste. Era {0}. Viene otra palabra...',need:'Necesitas {0} puntos para una pista',best:'Mejor racha: {0} - Puntos: {1}',letter:'Letra {0}',fig:'Dibujo del muñeco'},
+en:{sub:'Beat 3 levels, each one harder, with longer words. Pick a topic.',play:'Play',all:'All',hint:'Clue: {0} · {1} letters',nw:'New word',tip:'Hint (-{0} pts)',son:'Sound: on',sonNo:'Sound: off',menu:'Menu',lives:'Attempts left: {0}',score:'Level {0}/3 - {1} pts - Streak {2}',win:'You won! +{0} points',winEra:'. It was {0}',winLv:'. Level {0}!',winFin:'. You finished all 3 levels!',lose:'You lost. It was {0}. Next word coming...',need:'You need {0} points for a hint',best:'Best streak: {0} - Points: {1}',letter:'Letter {0}',fig:'Drawing of the figure'},
+pt:{sub:'Supere 3 níveis, cada um mais difícil, com palavras mais longas. Escolha um tema.',play:'Jogar',all:'Todas',hint:'Dica: {0} · {1} letras',nw:'Nova palavra',tip:'Dica (-{0} pts)',son:'Som: sim',sonNo:'Som: não',menu:'Menu',lives:'Tentativas restantes: {0}',score:'Nível {0}/3 - {1} pts - Sequência {2}',win:'Você ganhou! +{0} pontos',winEra:'. Era {0}',winLv:'. Nível {0}!',winFin:'. Você completou os 3 níveis!',lose:'Você perdeu. Era {0}. Vem outra palavra...',need:'Você precisa de {0} pontos para uma dica',best:'Melhor sequência: {0} - Pontos: {1}',letter:'Letra {0}',fig:'Desenho do boneco'},
+fr:{sub:'Réussis 3 niveaux, chacun plus difficile, avec des mots plus longs. Choisis un thème.',play:'Jouer',all:'Tous',hint:'Indice : {0} · {1} lettres',nw:'Nouveau mot',tip:'Indice (-{0} pts)',son:'Son : oui',sonNo:'Son : non',menu:'Menu',lives:'Essais restants : {0}',score:'Niveau {0}/3 - {1} pts - Série {2}',win:'Gagné ! +{0} points',winEra:'. C’était {0}',winLv:'. Niveau {0} !',winFin:'. Tu as terminé les 3 niveaux !',lose:'Perdu. C’était {0}. Mot suivant...',need:'Il te faut {0} points pour un indice',best:'Meilleure série : {0} - Points : {1}',letter:'Lettre {0}',fig:'Dessin du bonhomme'}};
+var LN={es:'Español',en:'English',pt:'Português',fr:'Français'},lang='es';
+try{lang=localStorage.getItem('adivina-lang')||''}catch(e){}
+if(!LN[lang]){lang=(navigator.language||'es').slice(0,2);if(!LN[lang])lang='es'}
+function t(k){var s=I[lang][k];for(var i=1;i<arguments.length;i++)s=s.replace('{'+(i-1)+'}',arguments[i]);return s}
+function lets(){return (lang==='es'?'ABCDEFGHIJKLMNÑOPQRSTUVWXYZ':'ABCDEFGHIJKLMNOPQRSTUVWXYZ').split('')}
+DATA=DATAS[lang];LETTERS=lets();
+function applyLang(){
+  document.documentElement.lang=lang;
+  document.querySelector('.start>p').textContent=t('sub');
+  el('play').textContent=t('play');el('new').textContent=t('nw');el('menu').textContent=t('menu');
+  el('mute').textContent=t(mute?'sonNo':'son');el('mus').textContent=t(mus?'mu':'muNo');tipLabel();topUI();
+  document.querySelector('svg[role=img]').setAttribute('aria-label',t('fig'));
+}
+function buildLangs(){
+  var b=el('langs');b.innerHTML='';
+  Object.keys(LN).forEach(function(k){
+    var x=document.createElement('button');x.type='button';x.textContent=LN[k];
+    if(k===lang)x.className='sel';
+    x.addEventListener('click',function(){setLang(k)});
+    b.appendChild(x);
+  });
+}
+function setLang(l){
+  lang=l;try{localStorage.setItem('adivina-lang',l)}catch(e){}
+  DATA=DATAS[l];sel='Todas';deck=[];LETTERS=lets();
+  build();buildLangs();buildCats();applyLang();showStart();
+}
+var sel="Todas",deck=[],best=0,pop=null,tm=null,pts=0,wins=0,level=1,rec=0,mute=false,ac=null,hints=0,BK="ahorcado-racha";
+  try{best=+localStorage.getItem(BK)||0}catch(e){}
+  try{rec=+localStorage.getItem("ahorcado-pts")||0}catch(e){}
+  function all(){var a=[];Object.keys(DATA).forEach(function(c){DATA[c].split(",").forEach(function(w){a.push([c,w])})});return a}
+  function draw(){
+    if(!deck.length){
+      deck=sel==="Todas"?all():DATA[sel].split(",").map(function(w){return [sel,w]});
+      for(var i=deck.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=deck[i];deck[i]=deck[j];deck[j]=t}
+    }
+    return deck.pop();
+  }
+  var LETTERS=lets();
+  var MAX=6;
+  var el=function(id){return document.getElementById(id)};
+  var norm=function(s){return s.toLowerCase().replace(/ñ/g,"#").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/#/g,"ñ").toUpperCase()};
+  var cur,orig,target,guessed,wrong,over,streak=0,last=-1;
+
+  function build(){
+    var k=el("keys");k.innerHTML="";
+    LETTERS.forEach(function(l){
+      var b=document.createElement("button");
+      b.type="button";b.textContent=l;b.setAttribute("data-l",l);b.setAttribute("aria-label",t("letter",l));
+      b.addEventListener("click",function(){guess(l)});
+      k.appendChild(b);
+    });
+  }
+  var usedW={};
+  function pick(L){
+    function inR(p){return p[1].length>=L[0]&&p[1].length<=L[1]}
+    var base=(sel==="Todas"?all():DATA[sel].split(",").map(function(w){return [sel,w]})).filter(inR);
+    if(base.length<4)base=all().filter(inR);
+    var pool=base.filter(function(p){return !usedW[p[1]]});
+    if(!pool.length){base.forEach(function(p){delete usedW[p[1]]});pool=base}
+    var d=pool[Math.floor(Math.random()*pool.length)];usedW[d[1]]=1;return d;
+  }
+  function start(){
+    clearTimeout(tm);MAX=6;var d,L=[[0,6],[7,8],[9,99]][level-1];d=pick(L);
+    cur=d;orig=cur[1];target=norm(orig);
+    guessed={};wrong=0;over=false;
+    el("hint").textContent=t("hint",cur[0],orig.length);
+    el("msg").textContent="";el("msg").className="msg";
+    var bs=el("keys").children;
+    for(var j=0;j<bs.length;j++){bs[j].disabled=false;bs[j].className=""}
+    render();
+  }
+  function render(){
+    var w=el("word");w.innerHTML="";
+    for(var i=0;i<orig.length;i++){
+      var s=document.createElement("span");s.className="slot";
+      var shown=guessed[target[i]];
+      if(shown){s.textContent=orig[i].toUpperCase();if(target[i]===pop)s.className+=" pop"}
+      else if(over){s.textContent=orig[i].toUpperCase();s.className+=" miss"}
+      w.appendChild(s);
+    }
+    var ps=document.querySelectorAll(".p");
+    for(var n=0;n<ps.length;n++){ps[n].setAttribute("class",n<Math.round(wrong*6/MAX)?"p on":"p")}
+    el("hat").style.display=Math.round(wrong*6/MAX)>0?"block":"none";
+    el("lives").textContent=t("lives",MAX-wrong);
+    el("score").textContent=t("score",level,pts,streak);
+    el("lvlbar").style.width=(wins>=24?100:(wins%8)*12.5)+"%";
+    if(pts>rec){rec=pts;try{localStorage.setItem("ahorcado-pts",rec)}catch(e){}}
+    if(streak>best){best=streak;try{localStorage.setItem(BK,best)}catch(e){}}
+    pop=null;
+  }
+  function guess(l){
+    if(over||guessed[l])return;
+    guessed[l]=true;pop=l;
+    var btn=el("keys").querySelector('[data-l="'+l+'"]');
+    btn.disabled=true;
+    if(target.indexOf(l)>-1){btn.className="ok";snd("ok")}
+    else{
+      btn.className="no";wrong++;snd("bad");
+      var st=el("stage");st.classList.remove("shake");void st.offsetWidth;st.classList.add("shake");
+    }
+    var won=true;
+    for(var i=0;i<target.length;i++){if(!guessed[target[i]]){won=false;break}}
+    if(won){over=true;streak++;wins++;var gain=10+target.length*2+(MAX-wrong)*5,lv=Math.min(3,1+Math.floor(wins/8)),up=lv>level,fin=wins>=24;pts+=gain;level=lv;snd(up||fin?"up":"win");bump("score");confetti();el("msg").textContent=t("win",gain)+(fin?t("winFin"):up?t("winLv",level):t("winEra",orig.toUpperCase()));el("msg").className="msg win"}
+    else if(wrong>=MAX){over=true;streak=0;flash();snd("lose");el("msg").textContent=t("lose",orig.toUpperCase());el("msg").className="msg lose"}
+    render();
+    if(over){var bs=el("keys").children;for(var j=0;j<bs.length;j++){bs[j].disabled=true}clearTimeout(tm);tm=setTimeout(won&&fin?showStart:start,won?(fin?5000:2600):3600)}
+  }
+  document.addEventListener("keydown",function(e){
+    if(e.ctrlKey||e.metaKey||e.altKey)return;
+    if(!el("start").classList.contains("hidden"))return;
+    if(e.key==="Enter"&&over){start();return}
+    var k=norm(e.key);
+    if(e.key.length===1&&LETTERS.indexOf(k)>-1)guess(k);
+  });
+  el("new").addEventListener("click",start);
+  function buildCats(){
+    var box=el("cats");box.innerHTML="";
+    ["Todas"].concat(Object.keys(DATA)).forEach(function(c){
+      var b=document.createElement("button");b.type="button";b.textContent=c==="Todas"?t("all"):c;
+      if(c===sel)b.className="sel";
+      b.addEventListener("click",function(){sel=c;deck=[];buildCats()});
+      box.appendChild(b);
+    });
+  }
+  function showStart(){
+    clearTimeout(tm);submitScore();el("game").classList.add("hidden");el("start").classList.remove("hidden");
+    el("best").textContent=(best||rec)?t("best",best,rec):"";
+  }
+  el("play").addEventListener("click",function(){
+    el("start").classList.add("hidden");el("game").classList.remove("hidden");streak=0;pts=0;wins=0;level=1;hints=0;tipLabel();snd("tap");playing=true;musicStart();lastSent=-1;start();
+  });
+  el("menu").addEventListener("click",showStart);
+  function confetti(){
+    if(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+    var c=document.createElement("div");c.className="conf";
+    var cols=["#ffb400","#1e7b4f","#c23b4b","#2f8fe0","#e05fb0"];
+    for(var i=0;i<46;i++){
+      var p=document.createElement("i");
+      p.style.left=Math.random()*100+"%";p.style.background=cols[i%5];
+      p.style.animationDelay=Math.random()*.4+"s";p.style.animationDuration=(1.4+Math.random()*1.2)+"s";
+      p.style.setProperty("--dx",(Math.random()*200-100)+"px");
+      c.appendChild(p);
+    }
+    document.body.appendChild(c);setTimeout(function(){c.remove()},3200);
+  }
+  function bump(id){var e=el(id);e.classList.remove("bump");void e.offsetWidth;e.classList.add("bump")}
+  function flash(){var s=el("stage");s.classList.remove("boom");void s.offsetWidth;s.classList.add("boom")}
+  function fx(){
+    var h=document.querySelector(".start h1"),t=h.textContent;
+    h.textContent="";h.setAttribute("aria-label",t);
+    t.split("").forEach(function(ch,i){
+      var s=document.createElement("span");s.textContent=ch;s.setAttribute("aria-hidden","true");
+      s.style.animationDelay=(i*.08)+"s";h.appendChild(s);
+    });
+    var bg=el("bg"),L="ABCDEFGHIJLMNÑOPRSTU";
+    for(var i=0;i<16;i++){
+      var s=document.createElement("span");s.textContent=L[i%L.length];
+      s.style.left=(Math.random()*95)+"%";s.style.fontSize=(2+Math.random()*3.5)+"rem";
+      s.style.animationDuration=(9+Math.random()*10)+"s";s.style.animationDelay=(-Math.random()*14)+"s";
+      bg.appendChild(s);
+    }
+    document.querySelectorAll(".p").forEach(function(p){p.setAttribute("pathLength","1")});
+  }
+  function snd(t){
+    if(mute)return;
+    try{
+      ac=ac||new (window.AudioContext||window.webkitAudioContext)();
+      var S={ok:[[660,.09,"sine"],[880,.12,"sine"]],bad:[[180,.25,"sawtooth"]],win:[[523,.1,"triangle"],[659,.1,"triangle"],[784,.1,"triangle"],[1047,.25,"triangle"]],lose:[[392,.18,"sawtooth"],[330,.18,"sawtooth"],[262,.35,"sawtooth"]],up:[[523,.08,"square"],[659,.08,"square"],[784,.08,"square"],[1047,.08,"square"],[1319,.3,"square"]],tap:[[500,.05,"sine"]]}[t]||[];
+      var at=ac.currentTime;
+      S.forEach(function(n){
+        var o=ac.createOscillator(),g=ac.createGain();
+        o.type=n[2];o.frequency.value=n[0];
+        g.gain.setValueAtTime(.0001,at);g.gain.exponentialRampToValueAtTime(.15,at+.01);g.gain.exponentialRampToValueAtTime(.0001,at+n[1]);
+        o.connect(g);g.connect(ac.destination);o.start(at);o.stop(at+n[1]+.02);at+=n[1]*.9;
+      });
+    }catch(e){}
+  }
+  el("mute").addEventListener("click",function(){mute=!mute;this.textContent=t(mute?"sonNo":"son")});
+  function tipLabel(){el("tip").textContent=t("tip",15+10*hints)}
+  el("tip").addEventListener("click",function(){
+    if(over)return;
+    var cost=15+10*hints;if(pts<cost){el("msg").textContent=t("need",cost);return}
+    var left=[];
+    for(var i=0;i<target.length;i++){if(!guessed[target[i]]&&left.indexOf(target[i])<0)left.push(target[i])}
+    if(left.length<2)return;
+    pts-=cost;hints++;tipLabel();guess(left[Math.floor(Math.random()*left.length)]);
+  });
+  I.es.mu='Música: sí';I.es.muNo='Música: no';I.en.mu='Music: on';I.en.muNo='Music: off';I.pt.mu='Música: sim';I.pt.muNo='Música: não';I.fr.mu='Musique : oui';I.fr.muNo='Musique : non';
+  var mus=true,mt=null,ms=0,playing=false;
+  var MEL=[523,659,784,659,523,659,784,1047,494,587,784,587,494,587,784,988,523,659,880,659,523,659,880,1047,523,698,880,698,523,698,880,1047];
+  var BAS=[131,0,0,0,196,0,0,0,98,0,0,0,147,0,0,0,110,0,0,0,165,0,0,0,87,0,0,0,131,0,0,0];
+  function note(f,at,d,ty,v){var o=ac.createOscillator(),g=ac.createGain();o.type=ty;o.frequency.value=f;g.gain.setValueAtTime(.0001,at);g.gain.exponentialRampToValueAtTime(v,at+.02);g.gain.exponentialRampToValueAtTime(.0001,at+d);o.connect(g);g.connect(ac.destination);o.start(at);o.stop(at+d+.05)}
+  function musicStart(){
+    if(!mus||mt)return;
+    try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume()}catch(e){return}
+    var next=ac.currentTime+.1;
+    mt=setInterval(function(){
+      while(next<ac.currentTime+.4){var k=ms%32;if(MEL[k])note(MEL[k],next,.3,'triangle',.11);if(BAS[k])note(BAS[k]*2,next,.7,'sine',.14);ms++;next+=.22}
+    },100);
+  }
+  function musicStop(){clearInterval(mt);mt=null}
+  document.addEventListener('pointerdown',function(){if(!playing){playing=true;musicStart()}else if(mus&&ac&&ac.state==='suspended')ac.resume()});
+  document.addEventListener('keydown',function(){if(!playing){playing=true;musicStart()}});
+  el('mus').addEventListener('click',function(){mus=!mus;this.textContent=t(mus?'mu':'muNo');if(mus){if(playing)musicStart()}else musicStop()});
+  document.addEventListener('visibilitychange',function(){if(document.hidden)musicStop();else if(mus&&playing)musicStart()});
+  var SB_URL='https://qaaqjrnusxsinqofvpmi.supabase.co',SB_KEY='sb_publishable_mj9mnq0VKNS63vBVLbFpOg_bMWbgI6x';
+  var topOn=SB_URL.indexOf('http')===0&&SB_KEY.indexOf('PEGA')<0,lastSent=-1;
+  I.es.tn='Tu apodo';I.es.tt='Top 100 mundial';I.es.tl='Cargando...';I.es.te='No se pudo cargar el ranking. Revisa tu conexión.';I.es.tz='Todavía no hay puntajes. ¡Sé el primero!';I.es.tc='Cerrar';I.es.tp='pts';
+  I.en.tn='Your nickname';I.en.tt='World Top 100';I.en.tl='Loading...';I.en.te='Could not load the ranking. Check your connection.';I.en.tz='No scores yet. Be the first!';I.en.tc='Close';I.en.tp='pts';
+  I.pt.tn='Seu apelido';I.pt.tt='Top 100 mundial';I.pt.tl='Carregando...';I.pt.te='Não foi possível carregar o ranking. Verifique sua conexão.';I.pt.tz='Ainda não há pontuações. Seja o primeiro!';I.pt.tc='Fechar';I.pt.tp='pts';
+  I.fr.tn='Ton pseudo';I.fr.tt='Top 100 mondial';I.fr.tl='Chargement...';I.fr.te='Impossible de charger le classement. Vérifie ta connexion.';I.fr.tz='Pas encore de scores. Sois le premier !';I.fr.tc='Fermer';I.fr.tp='pts';
+  var BADN=['FUCK','SHIT','BITCH','CUNT','NIGGER','NIGGA','FAGGOT','WHORE','SLUT','PORN','NAZI','HITLER','PUTA','PUTO','MIERDA','VERGA','PENDEJO','CABRON','MARICON','CARAJO','JODER','CHINGA','CARALHO','BUCETA','MERDA','VIADO','PUTAIN','MERDE','SALOPE','CONNARD','ENCULE','NIQUE','SEXO','SEXY'];
+  function cleanName(s){return String(s||'').replace(/[^A-Za-zÀ-ÿ0-9 ._-]/g,'').replace(/\s+/g,' ').trim().slice(0,14)}
+  function badName(s){var x=norm(s);if(/HTTP|WWW|\.COM|\.NET|\.ORG/.test(x))return true;for(var i=0;i<BADN.length;i++){if(x.indexOf(BADN[i])>-1)return true}return false}
+  function getPid(){var p='';try{p=localStorage.getItem('adivina-pid')||''}catch(e){}if(p.length<10){var a=new Uint8Array(16);(window.crypto||window.msCrypto).getRandomValues(a);p=Array.prototype.map.call(a,function(b){return ('0'+b.toString(16)).slice(-2)}).join('');try{localStorage.setItem('adivina-pid',p)}catch(e){}}return p}
+  function submitScore(){
+    if(!topOn||pts<=0||(pts+':'+best)===lastSent)return;
+    var n=cname;if(n.length<3)return;
+    if(badName(n))return;
+    lastSent=pts+':'+best;
+    fetch(SB_URL+'/rest/v1/rpc/submit_score',{method:'POST',headers:{'apikey':SB_KEY,'Content-Type':'application/json'},body:JSON.stringify({p_pid:getPid(),p_name:n,p_points:Math.min(pts,2500),p_streak:Math.min(best,100)})}).catch(function(){});
+  }
+  var tab='pts';
+  I.es.tr='Puntos';I.es.tk='Racha';I.es.tw='seguidas';I.en.tr='Points';I.en.tk='Streak';I.en.tw='in a row';I.pt.tr='Pontos';I.pt.tk='Sequência';I.pt.tw='seguidas';I.fr.tr='Points';I.fr.tk='Série';I.fr.tw='de suite';
+  function showTop(){el('topbox').hidden=false;loadTop()}
+  function setTab(k){tab=k;loadTop()}
+  function loadTop(){
+    var l=el('tbl'),m=el('tbm'),st=tab==='st';
+    el('ttp').className=st?'':'sel';el('tts').className=st?'sel':'';
+    l.innerHTML='';m.textContent=t('tl');
+    var q=st?'streak=gt.0&order=streak.desc,points.desc,created_at.asc':'points=gt.0&order=points.desc,created_at.asc';
+    fetch(SB_URL+'/rest/v1/scores?select=name,points,streak&'+q+'&limit=100',{headers:{'apikey':SB_KEY}})
+      .then(function(r){if(!r.ok)throw 0;return r.json()})
+      .then(function(rows){
+        m.textContent=rows.length?'':t('tz');
+        rows.forEach(function(r,i){
+          var li=document.createElement('li'),a=document.createElement('b'),n=document.createElement('span'),p=document.createElement('span');
+          a.textContent=i+1;n.textContent=String(r.name).slice(0,14);p.textContent=st?r.streak+' '+t('tw'):r.points+' '+t('tp');
+          li.appendChild(a);li.appendChild(n);li.appendChild(p);l.appendChild(li);
+        });
+      }).catch(function(){m.textContent=t('te')});
+  }
+  el('ttp').addEventListener('click',function(){setTab('pts')});
+  el('tts').addEventListener('click',function(){setTab('st')});
+  function topUI(){
+    el('topbtn').hidden=!topOn;el('name').hidden=!topOn;
+    el('name').placeholder=t('tn');el('topbtn').textContent=t('tt');el('tbh').textContent=t('tt');el('tbx').textContent=t('tc');el('ttp').textContent=t('tr');el('tts').textContent=t('tk');
+  }
+  try{el('name').value=localStorage.getItem('adivina-nombre')||''}catch(e){}
+  el('name').addEventListener('input',function(){
+    var v=cleanName(this.value);this.value=v;
+    this.style.borderColor=badName(v)?'var(--bad)':'';
+    try{localStorage.setItem('adivina-nombre',v)}catch(e){}
+  });
+  el('name').addEventListener('keydown',function(e){if(e.key==='Enter')el('play').click()});
+  el('topbtn').addEventListener('click',showTop);
+  el('tbx').addEventListener('click',function(){el('topbox').hidden=true});
+  el('topbox').addEventListener('click',function(e){if(e.target===this)this.hidden=true});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')el('topbox').hidden=true});
+  var cname='',okClaim=false;
+  I.es.nm1='Escribe un apodo de 3 a 14 letras o números.';I.es.nm2='Ese apodo ya está en uso. Elige otro.';
+  I.en.nm1='Type a nickname of 3 to 14 letters or numbers.';I.en.nm2='That nickname is already taken. Pick another one.';
+  I.pt.nm1='Escreva um apelido de 3 a 14 letras ou números.';I.pt.nm2='Esse apelido já está em uso. Escolha outro.';
+  I.fr.nm1='Écris un pseudo de 3 à 14 lettres ou chiffres.';I.fr.nm2='Ce pseudo est déjà pris. Choisis-en un autre.';
+  el('play').addEventListener('click',function(e){
+    if(!topOn||okClaim){okClaim=false;return}
+    e.stopImmediatePropagation();
+    var n=cleanName(el('name').value),m=el('nmsg');
+    m.textContent='';
+    if(!n){cname='';okClaim=true;el('play').click();return}
+    if(n.length<3||badName(n)){m.textContent=t('nm1');el('name').focus();return}
+    fetch(SB_URL+'/rest/v1/rpc/claim_name',{method:'POST',headers:{'apikey':SB_KEY,'Content-Type':'application/json'},body:JSON.stringify({p_pid:getPid(),p_name:n})})
+      .then(function(r){if(!r.ok)throw 0;return r.json()})
+      .then(function(ok){if(ok){cname=n;okClaim=true;el('play').click()}else{m.textContent=t('nm2')}})
+      .catch(function(){cname='';okClaim=true;el('play').click()});
+  },true);
+  el('name').addEventListener('input',function(){el('nmsg').textContent=''});
+  fx();buildLangs();buildCats();build();applyLang();showStart();
+})();
+</script>
+</body>
+</html>
